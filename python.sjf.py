@@ -1,6 +1,3 @@
-# Preemptive SJF Scheduling (SRTF)
-# Coded by ChatGPT - OS Class Example
-
 def findWaitingTime(processes, n, bt, at, wt):
     rt = bt.copy()  # Remaining time for each process
     complete = 0
@@ -71,5 +68,6 @@ if __name__ == "__main__":
         bt = int(input(f"Enter Burst Time for Process P{i + 1}: "))
         arrival_time.append(at)
         burst_time.append(bt)
+
 
     findavgTime(processes, n, burst_time, arrival_time)
